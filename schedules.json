@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sched_1778360916_https://hubstaff_com",
+    "target": "https://hubstaff.com/",
+    "mode": "2",
+    "interval": "hourly",
+    "interval_seconds": 3600,
+    "created_at": "2026-05-10T00:08:36.218535",
+    "last_run": "2026-05-21T11:38:00.083250",
+    "next_run": "2026-05-21T12:38:00.083250",
+    "run_count": 22,
+    "active": true
+  },
+  {
+    "id": "sched_1778766913_https://hubstaff_com",
+    "target": "https://hubstaff.com/",
+    "mode": "2",
+    "interval": "daily",
+    "interval_seconds": 86400,
+    "created_at": "2026-05-14T16:55:13.586961",
+    "last_run": "2026-05-20T21:23:01.712740",
+    "next_run": "2026-05-21T21:23:01.712740",
+    "run_count": 1,
+    "active": true
+  },
+  {
+    "id": "sched_1778767222_https://hubstaff_com",
+    "target": "https://hubstaff.com/",
+    "mode": "2",
+    "interval": "daily",
+    "interval_seconds": 86400,
+    "created_at": "2026-05-14T17:00:22.938611",
+    "last_run": "2026-05-20T21:23:01.716818",
+    "next_run": "2026-05-21T21:23:01.716818",
+    "run_count": 1,
+    "active": true
+  },
+  {
+    "id": "sched_1778767380_https://hubstaff_com",
+    "target": "https://hubstaff.com/",
+    "mode": "2",
+    "interval": "daily",
+    "interval_seconds": 86400,
+    "created_at": "2026-05-14T17:03:00.913063",
+    "last_run": "2026-05-20T21:23:01.716818",
+    "next_run": "2026-05-21T21:23:01.716818",
+    "run_count": 1,
+    "active": true
+  }
+]
